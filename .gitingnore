@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Credentials
+credentials/
+
+# Logs
+logs/
+*.log
+
+# Generated data
+data/faiss_index/
+uploads/

@@ -1,0 +1,46 @@
+
+# ==========================================
+# E-Commerce AI Customer Support System
+# Python 3.12
+# ==========================================
+
+# 1. Environment and configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# 2. AI and LLM
+openai
+crewai
+
+# 3. Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# 4. MCP Server
+mcp[cli]
+
+# 5. Google Sheets integration
+google-api-python-client
+google-auth
+
+# 6. RAG and vector database
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+
+# 7. Streamlit frontend
+streamlit
+Pillow
+
+# 8. Reliability and retries
+tenacity
+
+# 9. Testing
+pytest
+pytest-asyncio
